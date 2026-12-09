@@ -31,7 +31,7 @@ export default function App() {
       setEmployees(data.results);
       setActiveIndex(0);
     } catch (err) {
-      setError(err.message || 'Something went wrong. Please try again.');
+      setError(err.message || 'Something went wrong. Pleasee try again.');
     } finally {
       setLoading(false);
     }
